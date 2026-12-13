@@ -1,0 +1,17 @@
+package mypack;
+
+public class MyPackageClass {
+    public void display() {
+        System.out.println("Hello from mypack!");
+    }
+}
+import mypack.MyPackageClass;
+
+class PackageDemo {
+    public static void main(String[] args) {
+
+        MyPackageClass obj = new MyPackageClass();
+
+        obj.display();
+    }
+}
